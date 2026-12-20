@@ -60,6 +60,7 @@ Web content access and automation capabilities. Enables searching, scraping, and
 - [@co-browser/browser-use-mcp-server](https://github.com/co-browser/browser-use-mcp-server) - browser-use packaged as an MCP server with SSE transport. includes a dockerfile to run chromium in docker + a vnc server.
 - [Firecrawl MCP Server](https://github.com/mendableai/firecrawl-mcp-server) - Official Firecrawl MCP Server - Adds powerful web scraping to Cursor, Claude and any other LLM clients.
 - [Fetch MCP Server](https://github.com/modelcontextprotocol/servers/src/fetch) - Web content fetching and conversion for efficient LLM usage
+- [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ### 🎨 Art & Culture
 
