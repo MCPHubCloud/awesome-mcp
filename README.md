@@ -205,6 +205,7 @@ Tools and integrations that enhance the development workflow and environment man
 - [mcpdotdirect/evm-mcp-server](https://github.com/mcpdotdirect/evm-mcp-server) - Comprehensive blockchain services for 30+ EVM networks, supporting native tokens, ERC20, NFTs, smart contracts, transactions, and ENS resolution.
 - [bankless/onchain-mcp](https://github.com/Bankless/onchain-mcp/) - Bankless Onchain API to interact with smart contracts, query transaction and token information
 - [kukapay/cryptopanic-mcp-server](https://github.com/kukapay/cryptopanic-mcp-server) - Providing latest cryptocurrency news to AI agents, powered by CryptoPanic.
+- ☁️ [AI K-Stock Data](https://github.com/na77tech-creator/aikstockdata) - Free Korean stock end-of-day closes and DART disclosures for AI agents via remote MCP (https://mcp.aikstockdata.com/mcp); no signup or API key, not real-time.
 
 ### 🎮 Gaming
 
