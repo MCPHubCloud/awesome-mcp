@@ -261,6 +261,7 @@ Tools and integrations that enhance the development workflow and environment man
 - [akseyh/bear-mcp-server](https://github.com/akseyh/bear-mcp-server) - Allows the AI to read from your Bear Notes (macOS only)
 - [mcp-server-jfx](https://github.com/quarkiverse/quarkus-mcp-servers/tree/main/jfx) - Draw on JavaFX canvas.
 - [hmk/attio-mcp-server](https://github.com/hmk/attio-mcp-server) - Allows AI clients to manage records and notes in Attio CRM
+- [SpaceCorps/obop](https://github.com/SpaceCorps/obop) - Lets MCP clients search CRM leads and request approval to post invoices over stdio or HTTP.
 - [NON906/omniparser-autogui-mcp](https://github.com/NON906/omniparser-autogui-mcp) - Automatic operation of on - screen GUI.
 - [kj455/mcp-kibela](https://github.com/kj455/mcp-kibela) - Allows AI models to interact with [Kibela](https://kibe.la/)
 - [blurrah/mcp-graphql](https://github.com/blurrah/mcp-graphql) - Allows the AI to query GraphQL servers
